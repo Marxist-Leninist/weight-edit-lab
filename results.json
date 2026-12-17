@@ -1,0 +1,9 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M",
+  "stock_score": 0.4583333333333333,
+  "final_score": 0.4583333333333333,
+  "kept_edits": [],
+  "n_attempts": 38,
+  "n_kept": 0,
+  "hardware": "Muse VM CPU (shared vCPU), torch fp32"
+}

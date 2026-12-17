@@ -1,0 +1,146 @@
+[
+  {
+    "prompt": "Q: What is 17 + 25?\nA:",
+    "expect": "42",
+    "got": "17 + 25 =",
+    "correct": false
+  },
+  {
+    "prompt": "Q: What is 8 * 7?\nA:",
+    "expect": "56",
+    "got": "56.\n\nQ:",
+    "correct": true
+  },
+  {
+    "prompt": "Q: What is 93 - 38?\nA:",
+    "expect": "55",
+    "got": "93 - 38 =",
+    "correct": false
+  },
+  {
+    "prompt": "Q: What is 12 * 6?\nA:",
+    "expect": "72",
+    "got": "64.\n\nQ:",
+    "correct": false
+  },
+  {
+    "prompt": "Q: What is 45 + 29?\nA:",
+    "expect": "74",
+    "got": "105.\nB:",
+    "correct": false
+  },
+  {
+    "prompt": "Q: What is 100 - 63?\nA:",
+    "expect": "37",
+    "got": "100 - 63",
+    "correct": false
+  },
+  {
+    "prompt": "Q: What is 9 * 9?\nA:",
+    "expect": "81",
+    "got": "9 * 9 is 8",
+    "correct": false
+  },
+  {
+    "prompt": "Q: What is 56 / 8?\nA:",
+    "expect": "7",
+    "got": "56 / 8 =",
+    "correct": false
+  },
+  {
+    "prompt": "Q: What is 23 + 48?\nA:",
+    "expect": "71",
+    "got": "23 + 48 =",
+    "correct": false
+  },
+  {
+    "prompt": "Q: What is 15 * 4?\nA:",
+    "expect": "60",
+    "got": "60.\nB:",
+    "correct": true
+  },
+  {
+    "prompt": "Q: What is 88 - 29?\nA:",
+    "expect": "59",
+    "got": "88 - 29 =",
+    "correct": false
+  },
+  {
+    "prompt": "Q: What is 6 * 13?\nA:",
+    "expect": "78",
+    "got": "6 * 13 =",
+    "correct": false
+  },
+  {
+    "prompt": "The capital of France is",
+    "expect": "Paris",
+    "got": "the capital of the country.",
+    "correct": false
+  },
+  {
+    "prompt": "The capital of Japan is",
+    "expect": "Tokyo",
+    "got": "Tokyo.\n\nThe capital of Japan",
+    "correct": true
+  },
+  {
+    "prompt": "The chemical symbol for water is",
+    "expect": "H2O",
+    "got": "H2O.\n\nThe chemical",
+    "correct": true
+  },
+  {
+    "prompt": "The first president of the United States was George",
+    "expect": "Washington",
+    "got": "Washington. He was born in Virginia in",
+    "correct": true
+  },
+  {
+    "prompt": "The planet closest to the Sun is",
+    "expect": "Mercury",
+    "got": "the Earth. The Sun is the source",
+    "correct": false
+  },
+  {
+    "prompt": "The largest ocean on Earth is the",
+    "expect": "Pacific",
+    "got": "Pacific Ocean. It is the second largest",
+    "correct": true
+  },
+  {
+    "prompt": "Shakespeare wrote the play",
+    "expect": "Hamlet",
+    "got": "in the form of a sonnet. The",
+    "correct": false
+  },
+  {
+    "prompt": "The currency of the United Kingdom is the",
+    "expect": "pound",
+    "got": "pound sterling. The pound is the",
+    "correct": true
+  },
+  {
+    "prompt": "Water is made of hydrogen and",
+    "expect": "oxygen",
+    "got": "oxygen.\n\nThe hydrogen and oxygen",
+    "correct": true
+  },
+  {
+    "prompt": "The capital of Australia is",
+    "expect": "Canberra",
+    "got": "Canberra, the capital of Australia.",
+    "correct": true
+  },
+  {
+    "prompt": "The fastest land animal is the",
+    "expect": "cheetah",
+    "got": "cheetah, which can reach speeds of",
+    "correct": true
+  },
+  {
+    "prompt": "The boiling point of water at sea level is 100 degrees",
+    "expect": "Celsius",
+    "got": "Celsius.\n\nThe boiling point of",
+    "correct": true
+  }
+]

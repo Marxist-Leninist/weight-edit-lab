@@ -1,0 +1,38 @@
+{"i": 0, "spec": {"kind": "scale", "param": "model.layers.0.self_attn.o_proj.weight", "factor": 0.9}, "score": 0.4166666666666667, "kept": false, "eval_seconds": 33.35, "sec_per_task": 1.389}
+{"i": 1, "spec": {"kind": "scale", "param": "model.layers.0.mlp.down_proj.weight", "factor": 0.9}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 31.29, "sec_per_task": 1.304}
+{"i": 2, "spec": {"kind": "scale", "param": "model.layers.0.self_attn.o_proj.weight", "factor": 1.1}, "score": 0.4166666666666667, "kept": false, "eval_seconds": 29.72, "sec_per_task": 1.238}
+{"i": 3, "spec": {"kind": "scale", "param": "model.layers.0.mlp.down_proj.weight", "factor": 1.1}, "score": 0.4166666666666667, "kept": false, "eval_seconds": 29.57, "sec_per_task": 1.232}
+{"i": 4, "spec": {"kind": "low_rank", "param": "model.layers.0.mlp.up_proj.weight", "alpha": 0.05, "seed": 1000}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 29.95, "sec_per_task": 1.248}
+{"i": 5, "spec": {"kind": "low_rank", "param": "model.layers.0.mlp.up_proj.weight", "alpha": -0.05, "seed": 1000}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 30.93, "sec_per_task": 1.289}
+{"i": 6, "spec": {"kind": "scale", "param": "model.layers.5.self_attn.o_proj.weight", "factor": 0.9}, "score": 0.4166666666666667, "kept": false, "eval_seconds": 29.51, "sec_per_task": 1.229}
+{"i": 7, "spec": {"kind": "scale", "param": "model.layers.5.mlp.down_proj.weight", "factor": 0.9}, "score": 0.4166666666666667, "kept": false, "eval_seconds": 28.51, "sec_per_task": 1.188}
+{"i": 8, "spec": {"kind": "scale", "param": "model.layers.5.self_attn.o_proj.weight", "factor": 1.1}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 31.7, "sec_per_task": 1.321}
+{"i": 9, "spec": {"kind": "scale", "param": "model.layers.5.mlp.down_proj.weight", "factor": 1.1}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 29.78, "sec_per_task": 1.241}
+{"i": 10, "spec": {"kind": "low_rank", "param": "model.layers.5.mlp.up_proj.weight", "alpha": 0.05, "seed": 1005}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 31.4, "sec_per_task": 1.308}
+{"i": 11, "spec": {"kind": "low_rank", "param": "model.layers.5.mlp.up_proj.weight", "alpha": -0.05, "seed": 1005}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 32.73, "sec_per_task": 1.364}
+{"i": 12, "spec": {"kind": "scale", "param": "model.layers.10.self_attn.o_proj.weight", "factor": 0.9}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 36.61, "sec_per_task": 1.525}
+{"i": 13, "spec": {"kind": "scale", "param": "model.layers.10.mlp.down_proj.weight", "factor": 0.9}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 32.68, "sec_per_task": 1.362}
+{"i": 14, "spec": {"kind": "scale", "param": "model.layers.10.self_attn.o_proj.weight", "factor": 1.1}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 35.34, "sec_per_task": 1.472}
+{"i": 15, "spec": {"kind": "scale", "param": "model.layers.10.mlp.down_proj.weight", "factor": 1.1}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 27.72, "sec_per_task": 1.155}
+{"i": 16, "spec": {"kind": "low_rank", "param": "model.layers.10.mlp.up_proj.weight", "alpha": 0.05, "seed": 1010}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 28.62, "sec_per_task": 1.192}
+{"i": 17, "spec": {"kind": "low_rank", "param": "model.layers.10.mlp.up_proj.weight", "alpha": -0.05, "seed": 1010}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 30.99, "sec_per_task": 1.291}
+{"i": 18, "spec": {"kind": "scale", "param": "model.layers.15.self_attn.o_proj.weight", "factor": 0.9}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 28.49, "sec_per_task": 1.187}
+{"i": 19, "spec": {"kind": "scale", "param": "model.layers.15.mlp.down_proj.weight", "factor": 0.9}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 29.0, "sec_per_task": 1.208}
+{"i": 20, "spec": {"kind": "scale", "param": "model.layers.15.self_attn.o_proj.weight", "factor": 1.1}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 28.51, "sec_per_task": 1.188}
+{"i": 21, "spec": {"kind": "scale", "param": "model.layers.15.mlp.down_proj.weight", "factor": 1.1}, "score": 0.4166666666666667, "kept": false, "eval_seconds": 28.11, "sec_per_task": 1.171}
+{"i": 22, "spec": {"kind": "low_rank", "param": "model.layers.15.mlp.up_proj.weight", "alpha": 0.05, "seed": 1015}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 27.61, "sec_per_task": 1.15}
+{"i": 23, "spec": {"kind": "low_rank", "param": "model.layers.15.mlp.up_proj.weight", "alpha": -0.05, "seed": 1015}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 27.18, "sec_per_task": 1.133}
+{"i": 24, "spec": {"kind": "scale", "param": "model.layers.20.self_attn.o_proj.weight", "factor": 0.9}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 36.01, "sec_per_task": 1.5}
+{"i": 25, "spec": {"kind": "scale", "param": "model.layers.20.mlp.down_proj.weight", "factor": 0.9}, "score": 0.4166666666666667, "kept": false, "eval_seconds": 31.06, "sec_per_task": 1.294}
+{"i": 26, "spec": {"kind": "scale", "param": "model.layers.20.self_attn.o_proj.weight", "factor": 1.1}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 29.35, "sec_per_task": 1.223}
+{"i": 27, "spec": {"kind": "scale", "param": "model.layers.20.mlp.down_proj.weight", "factor": 1.1}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 28.71, "sec_per_task": 1.196}
+{"i": 28, "spec": {"kind": "low_rank", "param": "model.layers.20.mlp.up_proj.weight", "alpha": 0.05, "seed": 1020}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 29.7, "sec_per_task": 1.237}
+{"i": 29, "spec": {"kind": "low_rank", "param": "model.layers.20.mlp.up_proj.weight", "alpha": -0.05, "seed": 1020}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 31.1, "sec_per_task": 1.296}
+{"i": 30, "spec": {"kind": "scale", "param": "model.layers.25.self_attn.o_proj.weight", "factor": 0.9}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 31.28, "sec_per_task": 1.303}
+{"i": 31, "spec": {"kind": "scale", "param": "model.layers.25.mlp.down_proj.weight", "factor": 0.9}, "score": 0.4166666666666667, "kept": false, "eval_seconds": 30.99, "sec_per_task": 1.291}
+{"i": 32, "spec": {"kind": "scale", "param": "model.layers.25.self_attn.o_proj.weight", "factor": 1.1}, "score": 0.4166666666666667, "kept": false, "eval_seconds": 29.62, "sec_per_task": 1.234}
+{"i": 33, "spec": {"kind": "scale", "param": "model.layers.25.mlp.down_proj.weight", "factor": 1.1}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 29.81, "sec_per_task": 1.242}
+{"i": 34, "spec": {"kind": "low_rank", "param": "model.layers.25.mlp.up_proj.weight", "alpha": 0.05, "seed": 1025}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 32.03, "sec_per_task": 1.334}
+{"i": 35, "spec": {"kind": "low_rank", "param": "model.layers.25.mlp.up_proj.weight", "alpha": -0.05, "seed": 1025}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 29.83, "sec_per_task": 1.243}
+{"i": 36, "spec": {"kind": "rows_scale", "param": "model.embed_tokens.weight", "rows": [32, 33, 34, 35, 36, 37, 38, 39, 40, 41], "factor": 0.95}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 29.79, "sec_per_task": 1.241}
+{"i": 37, "spec": {"kind": "rows_scale", "param": "model.embed_tokens.weight", "rows": [32, 33, 34, 35, 36, 37, 38, 39, 40, 41], "factor": 1.05}, "score": 0.4583333333333333, "kept": false, "eval_seconds": 30.05, "sec_per_task": 1.252}
